@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const SITE_URL = "https://silverstream.io";
 export const SITE_NAME = "Silverstream AI Solutions";
 export const SITE_DESCRIPTION =
-  "Silverstream AI Solutions helps small and midsize businesses put AI to work on inventory, billing, HR, compliance, and the other tasks that eat up their week.";
+  "Silverstream AI Solutions helps small and midsize businesses put AI to work on inventory, billing, marketing, compliance, and the other tasks that eat up their week.";
 
 // Served by app/opengraph-image.tsx. Listed explicitly because a page's own
 // openGraph metadata replaces the one Next.js would otherwise add.

@@ -30,7 +30,7 @@ export default function OpengraphImage() {
           Practical AI for small and midsize businesses
         </div>
         <div style={{ fontSize: 32, color: "#9ca3af", marginTop: 32 }}>
-          Inventory · Billing · HR · Compliance
+          Inventory · Billing · Marketing · Compliance
         </div>
       </div>
     ),

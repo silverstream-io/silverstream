@@ -3,7 +3,7 @@ import { pageMetadata } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Silverstream AI Solutions - AI Transformation for Small Business",
   description:
-    "Find where your team's time goes and put AI to work getting it back. Custom AI agents for inventory, billing, HR, and compliance.",
+    "Find where your team's time goes and put AI to work getting it back. Custom AI agents for inventory, billing, marketing, and compliance.",
   path: "/",
 });
 

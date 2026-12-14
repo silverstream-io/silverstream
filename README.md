@@ -4,7 +4,7 @@ Marketing site and contact form for Silverstream AI Solutions, an AI transformat
 
 ## What Silverstream does
 
-Silverstream helps existing SMBs put AI to work on the everyday tasks that eat up their week: inventory, billing, HR, compliance, and whatever else is slowing the team down. Engagements follow four steps:
+Silverstream helps existing SMBs put AI to work on the everyday tasks that eat up their week: inventory, billing, marketing, compliance, and whatever else is slowing the team down. Engagements follow four steps:
 
 - **Listen**: Interview the owner and the people doing the work to find where time and money are leaking.
 - **Map**: Prioritize improvements by impact and effort.
