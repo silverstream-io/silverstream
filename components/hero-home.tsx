@@ -12,9 +12,9 @@ const painPoints = [
     fix: "Generate invoices, follow up on overdue accounts, and match payments automatically.",
   },
   {
-    area: "HR",
-    pain: "Onboarding checklists, PTO requests, and the same policy questions every week.",
-    fix: "Answer policy questions instantly, route requests, and keep employee records current.",
+    area: "Marketing",
+    pain: "Posts that never get written, newsletters that slip, and leads that go cold.",
+    fix: "Draft content in your voice, keep campaigns on schedule, and follow up with every lead.",
   },
   {
     area: "Compliance",
@@ -43,7 +43,7 @@ export default function HeroHome() {
             </h1>
             <div className="mx-auto max-w-3xl">
               <p className="mb-8 text-xl text-indigo-200/65">
-                Inventory, billing, HR, compliance. Every small business
+                Inventory, billing, marketing, compliance. Every small business
                 wrestles with the same handful of time sinks, and every one of
                 them can be improved with the right AI. Silverstream AI
                 Solutions helps you find where the hours go and puts AI to work
